@@ -97,8 +97,6 @@ https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/tDTUIRm.png",IRT (720p)
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
-#EXTINF:-1 tvg-id="s0.islandiya" group-title="Україна" tvg-logo="https://i.imgur.com/9ql4jXv.png",Islandia (720p)
-https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.itv-lv" group-title="Україна" tvg-logo="https://i.imgur.com/NZdT9yJ.png",ITV (720p)
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/CxsUpGz.png",Izmail TV (384p)
@@ -217,8 +215,6 @@ http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
 https://simf.1tvcrimea.ru/simferopol24.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/FfYVCJC.png",Simon (720p) [Geo-blocked]
 https://hls.simon.ua/live-HD/live/playlist.m3u8
-#EXTINF:-1 tvg-id="s0.sportklub-01-hr" group-title="Україна" tvg-logo="https://i.imgur.com/XiXwr5h.png",SK 1 (720p)
-http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.solnce" group-title="Україна" tvg-logo="https://i.imgur.com/MrkQLTp.png" http-user-agent="curl/8.16.0",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
@@ -349,10 +345,6 @@ http://trk555.tv:8888/live
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 tvg-id="s0.scifi-pl" group-title="Россия" tvg-logo="https://i.imgur.com/nSSUHcg.png",.sci-fi (576p)
 http://31.148.48.15/SONY_SCI_FI/index.m3u8
-#EXTINF:-1 tvg-id="s0.amedia1" group-title="Россия" tvg-logo="https://i.imgur.com/2pAHdAi.png",A1 (576p)
-http://58.147.140.106:8000/play/a0ji/index.m3u8
-#EXTINF:-1 tvg-id="s0.a2-tr" group-title="Россия" tvg-logo="https://i.imgur.com/NqHla2V.png",A2 (576p)
-http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="s0.afontovo-kr" group-title="Россия" tvg-logo="https://i.imgur.com/StFfPaI.png",Afontovo
 https://stream.afontovo.ru/hd.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/bcw0s4V.png",AIST TV (1080p)
@@ -860,10 +852,6 @@ http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 tvg-id="s0.rodnoe-kino" group-title="Россия" tvg-logo="https://i.imgur.com/H70LxoZ.png",Rodnoe Kino (576p)
 http://31.148.48.15/Rodnoe_kino/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/GnbNG0r.png" http-referrer="https://gtrkvainah.ru/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)",Rossiya 1 Vainah (576i)
-#EXTVLCOPT:http-referrer=https://gtrkvainah.ru/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)
-https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",RT Balkan (1080p)
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.rtd-en" group-title="Россия" tvg-logo="https://i.imgur.com/aeu5zIC.png",RT Documentary Russian (1080p)
