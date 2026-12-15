@@ -41,6 +41,8 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="s0.24news-ua" group-title="Україна" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",Channel 24 (Ukraine) (1080p)
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
+#EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/O9nQ5po.png",Cherniveckiy promin (720p)
+https://langate.tv/promin/live_720/index.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/2cYzroj.png",ChP info (576p)
 http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-id="s0.krym24" group-title="Україна" tvg-logo="https://i.imgur.com/k4C0uvp.png",Crimea 24 (576p)
@@ -127,7 +129,7 @@ http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/5JmT4mW.png",MEGOGO Sport
 http://194.213.121.1:4321/udp/228.0.0.19:1234
-#EXTINF:-1 tvg-id="s1.5772" group-title="Україна" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet (720p)
+#EXTINF:-1 tvg-id="s0.millet" group-title="Україна" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/NHjg1Jm.png",Misto+ (360p)
 http://93.78.206.172:8080/stream3/stream.m3u8
@@ -152,7 +154,7 @@ http://31.131.139.253:9002/novoros/index.m3u8
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/NL_UA.svg/960px-NL_UA.svg.png",Novyny.Live
 rtmp://95.67.11.153/klive/stream
-#EXTINF:-1 tvg-id="s0.atv-bazmoc" group-title="Україна" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV (1080p) [Not 24/7]
+#EXTINF:-1 group-title="Україна" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV (1080p) [Not 24/7]
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="s0.ntn-ua" group-title="Україна" tvg-logo="https://i.imgur.com/AmyCNJv.png",NTN (Ukraine) (1080i)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
@@ -303,7 +305,7 @@ http://31.148.48.15/SONY_SCI_FI/index.m3u8
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="s0.a2-tr" group-title="Россия" tvg-logo="https://i.imgur.com/NqHla2V.png",A2 (576p)
 http://58.147.140.106:8000/play/a0jj/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/StFfPaI.png",Afontovo
+#EXTINF:-1 tvg-id="s0.afontovo-kr" group-title="Россия" tvg-logo="https://i.imgur.com/StFfPaI.png",Afontovo
 https://stream.afontovo.ru/hd.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/bcw0s4V.png",AIST TV (1080p)
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
@@ -317,7 +319,7 @@ https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all
 http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="s0.aris24" group-title="Россия" tvg-logo="https://i.imgur.com/CTFVEAb.png",Aris 24 (720p) [Not 24/7]
 http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
-#EXTINF:-1 tvg-id="s1.7598" group-title="Россия" tvg-logo="https://i.imgur.com/blAtdkJ.png",Arkhyz 24 (1080p)
+#EXTINF:-1 tvg-id="s0.arxyz24" group-title="Россия" tvg-logo="https://i.imgur.com/blAtdkJ.png",Arkhyz 24 (1080p)
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.arktika-24" group-title="Россия" tvg-logo="https://i.imgur.com/kmbdyr6.png",Arktika 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
@@ -438,7 +440,7 @@ https://cityeden.catcast.tv/content/34100/index.m3u8
 https://cityeden.catcast.tv/content/47516/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/V3MTfyc.png",City Eden Sirtaki TV [Not 24/7]
 https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 tvg-id="s0.cityedem-telenov" group-title="Россия" tvg-logo="https://i.imgur.com/mT5liTh.png",City Eden TeleNovella [Not 24/7]
+#EXTINF:-1 tvg-id="s1.566258" group-title="Россия" tvg-logo="https://i.imgur.com/mT5liTh.png",City Eden TeleNovella [Not 24/7]
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/X9kACKi.png",City Eden TV [Not 24/7]
 https://cityeden.catcast.tv/content/34246/index.m3u8
@@ -634,11 +636,11 @@ http://46.32.176.50/mcmtop/index.m3u8
 #EXTINF:-1 tvg-id="s0.mezzo-live-hd" group-title="Россия" tvg-logo="https://i.imgur.com/H9ytKPN.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Mezzo Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://45.84.187.172:3001/udp/239.10.10.76:5000
-#EXTINF:-1 tvg-id="s1.5772" group-title="Россия" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet (720p)
+#EXTINF:-1 tvg-id="s0.millet" group-title="Россия" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet (720p)
 https://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://bridgemusic.ru/s/img/channels/mini-disco-logo.png",Mini Disco (720p) [Geo-blocked]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
-#EXTINF:-1 tvg-id="s1.575959" group-title="Россия" tvg-logo="https://minidey.ru/media/images/minidey_banner.png",Ministerstvo idey (1080p)
+#EXTINF:-1 tvg-id="s0.ministerstvo-idey" group-title="Россия" tvg-logo="https://minidey.ru/media/images/minidey_banner.png",Ministerstvo idey (1080p)
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.mir-24" group-title="Россия" tvg-logo="https://i.imgur.com/dj9c8Yd.png",Mir 24 (1080p)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
@@ -661,6 +663,8 @@ http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.moskva-24" group-title="Россия" tvg-logo="https://i.imgur.com/gXbUMVy.png",Moskva 24 (1080p)
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 tvg-id="s0.doverie" group-title="Россия" tvg-logo="https://i.imgur.com/QDqDQzt.png",Moskva. Doveriye (576p)
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png",Moy mir (720p)
 https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 tvg-id="s0.moya-planeta" group-title="Россия" tvg-logo="https://i.imgur.com/uIiAdBv.png",Moya Planeta (720p)
@@ -705,7 +709,7 @@ https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.nn-24" group-title="Россия" tvg-logo="https://i.imgur.com/ZWgPVIC.png",Nizhniy Novgorod 24 (1080p)
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
-#EXTINF:-1 tvg-id="s1.146049" group-title="Россия" tvg-logo="https://i.imgur.com/2JspHVY.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",NovgorOblTV [Geo-blocked]
+#EXTINF:-1 tvg-id="s0.novgorodskoe-obl-tv" group-title="Россия" tvg-logo="https://i.imgur.com/2JspHVY.png" http-user-agent="WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",NovgorOblTV [Geo-blocked]
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/ijmf0bV.png",Novorossiya TV (1080p) [Geo-blocked]
@@ -759,12 +763,10 @@ http://91.224.16.9:7779/Oplot_2/index.m3u8
 http://31.131.141.195:8000/play/a006/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/RvUkId2.png",Oplot TV SD (1080p) [Geo-blocked]
 http://31.131.139.253:9002/oplot_hd/index.m3u8
-#EXTINF:-1 tvg-id="s1.450823" group-title="Россия" tvg-logo="https://i.imgur.com/N0Zn4zU.png",Osetiya-Iryston (1080p)
+#EXTINF:-1 tvg-id="s0.osetia-iryston" group-title="Россия" tvg-logo="https://i.imgur.com/N0Zn4zU.png",Osetiya-Iryston (1080p)
 https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",OSN (1080p)
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/7orZOJA.png",Otkritiy mir. Zdorove (576p)
-https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg",OTR (576p)
 http://31.148.5.241/kanal_9/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/2zd8trG.png",OTV-Prim (720p)
@@ -784,7 +786,7 @@ https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
 http://31.148.48.15/Poehali/index.m3u8
 #EXTINF:-1 tvg-id="s0.prima" group-title="Россия" tvg-logo="https://i.imgur.com/33XGMch.png",Prima (Russia) (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-id="s1.7770" group-title="Россия" tvg-logo="https://i.imgur.com/1u8KvTD.png",Pro Business (720p)
+#EXTINF:-1 tvg-id="s0.pro-business" group-title="Россия" tvg-logo="https://i.imgur.com/1u8KvTD.png",Pro Business (720p)
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.pro-lyubov" group-title="Россия" tvg-logo="https://i.imgur.com/QpIGAT0.png",Pro Lyubov (1080p)
 http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
@@ -881,9 +883,9 @@ https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png",Samara-GIS (1080p) [Not 24/7]
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="s1.7019" group-title="Россия" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg (576p)
+#EXTINF:-1 tvg-id="s0.sankt-peterburg" group-title="Россия" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg (576p)
 http://31.148.48.15/Sankt_Peterburg/index.m3u8
-#EXTINF:-1 tvg-id="s1.7019" group-title="Россия" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg HD (720p)
+#EXTINF:-1 tvg-id="s0.sankt-peterburg" group-title="Россия" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg HD (720p)
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 #EXTINF:-1 tvg-id="s0.sapfir" group-title="Россия" tvg-logo="https://i.imgur.com/NMOBvle.png",Saphire (1080p)
 http://77.232.131.211/Sapfir/manifest.m3u8
@@ -968,9 +970,9 @@ https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1 tvg-id="s0.malysh" group-title="Россия" tvg-logo="https://i.imgur.com/c0zZUR1.png",SuperGeroi (1080p)
 http://31.148.48.15/Malish_TV/index.m3u8
-#EXTINF:-1 tvg-id="s1.6778" group-title="Россия" tvg-logo="https://i.imgur.com/OxvqXMt.png",Surgut 24
+#EXTINF:-1 tvg-id="s0.surgut-24" group-title="Россия" tvg-logo="https://i.imgur.com/OxvqXMt.png",Surgut 24
 https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/3cP2fmX.png",Svoyo TV (1080p)
+#EXTINF:-1 tvg-id="s0.svoyo-tv-berezniki" group-title="Россия" tvg-logo="https://i.imgur.com/3cP2fmX.png",Svoyo TV (1080p)
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.ct24-cz" group-title="Россия" tvg-logo="https://i.imgur.com/1W6R14o.png",T24 (576p)
 http://178.134.1.158:8081/t24/index.m3u8
@@ -983,7 +985,7 @@ http://31.148.48.15/Sochi_HD/index.m3u8
 #EXTINF:-1 tvg-id="s0.telekafe" group-title="Россия" tvg-logo="https://i.imgur.com/1H3h1HL.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Telecafe (Russia) (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-#EXTINF:-1 tvg-id="s1.6838" group-title="Россия" tvg-logo="https://i.imgur.com/071JRrb.png",TeleDom
+#EXTINF:-1 tvg-id="s0.teledom" group-title="Россия" tvg-logo="https://i.imgur.com/071JRrb.png",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 tvg-id="s0.krasnodar" group-title="Россия" tvg-logo="https://i.imgur.com/YVtutzp.png",Telekanal Krasnodar (1080p)
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
@@ -1035,7 +1037,7 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1 tvg-id="s0.tv3-ee" group-title="Россия" tvg-logo="https://i.imgur.com/JLAvq8O.png",TV-3 Belarus (576p)
 http://178.124.179.122:8080/TB-3/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",TVK (Russia) (576p)
+#EXTINF:-1 tvg-id="s0.tvk-krasnoyarsk" group-title="Россия" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",TVK (Russia) (576p)
 https://air.tvk6.ru/tvk24/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.tvoyo-tv-hd" group-title="Россия" tvg-logo="https://i.imgur.com/kKAM7dP.png",Tvoe TV (1080p)
 http://tvoetv.space:8080/tvoetv/index.m3u8
