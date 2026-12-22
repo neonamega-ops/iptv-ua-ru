@@ -7,8 +7,6 @@ http://91.214.48.158:4022/udp/224.2.2.4:10000
 https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.36-6-tv" group-title="Україна" tvg-logo="https://i.imgur.com/sC0K5BZ.png",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/bSXKdK5.png",100% NEWS (576p)
-http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/JQZkxeA.png",555 (720p)
 http://trk555.tv:8888/live
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/LCXvbQX.png" http-user-agent="curl/8.16.0",Apostrophe TV (1080p)
@@ -150,7 +148,7 @@ http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/NL_UA.svg/960px-NL_UA.svg.png",Novyny.Live
 rtmp://95.67.11.153/klive/stream
-#EXTINF:-1 group-title="Україна" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="s0.atv-bazmoc" group-title="Україна" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV (1080p) [Not 24/7]
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="s0.ntn-ua" group-title="Україна" tvg-logo="https://i.imgur.com/AmyCNJv.png",NTN (Ukraine) (1080i)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
@@ -159,8 +157,6 @@ https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/ubldSBv.png" http-user-agent="curl/8.16.0",Obozrevatel TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
-#EXTINF:-1 tvg-id="s0.ont-by" group-title="Україна" tvg-logo="https://i.imgur.com/jFP50g2.png",Obshchestvennoe Nezavisimoe Televidenie (576p)
-http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-id="s0.one-planet" group-title="Україна" tvg-logo="https://i.imgur.com/N7FBNjV.png",One Planet (1080p)
 http://dtv.vol.net.ua/OnePlanet/index.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/RvUkId2.png",Oplot TV (1080p) [Geo-blocked]
@@ -303,6 +299,10 @@ http://trk555.tv:8888/live
 http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 tvg-id="s0.scifi-pl" group-title="Россия" tvg-logo="https://i.imgur.com/nSSUHcg.png",.sci-fi (576p)
 http://31.148.48.15/SONY_SCI_FI/index.m3u8
+#EXTINF:-1 tvg-id="s0.amedia1" group-title="Россия" tvg-logo="https://i.imgur.com/2pAHdAi.png",A1 (576p)
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 tvg-id="s0.a2-tr" group-title="Россия" tvg-logo="https://i.imgur.com/NqHla2V.png",A2 (576p)
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="s0.afontovo-kr" group-title="Россия" tvg-logo="https://i.imgur.com/StFfPaI.png",Afontovo
 https://stream.afontovo.ru/hd.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/bcw0s4V.png",AIST TV (1080p)
@@ -402,9 +402,43 @@ http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 http://flussonic.linkintel.ru/che/index.m3u8
 #EXTINF:-1 tvg-id="s0.cinema" group-title="Россия" tvg-logo="https://i.imgur.com/b5e9qUA.png",Cinema (Russia) (576p)
 http://flussonic.linkintel.ru/cinema/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/qpe8L27.png",City Eden AutoGid [Not 24/7]
+https://cityeden.catcast.tv/content/47515/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/38Q5L5W.png",City Eden Birma Play [Not 24/7]
+https://cityeden.catcast.tv/content/34364/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/l7BE8l6.png",City Eden Classic Music [Not 24/7]
+https://cityeden.catcast.tv/content/47400/index.m3u8
+#EXTINF:-1 tvg-id="s0.cityedem-kinoact" group-title="Россия" tvg-logo="https://i.imgur.com/uuzuvD0.png",City Eden KinoAction [Not 24/7]
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/67CWCtz.png",City Eden KinoArt [Not 24/7]
+https://cityeden.catcast.tv/content/38398/index.m3u8
+#EXTINF:-1 tvg-id="s0.cityedem-kinoazia" group-title="Россия" tvg-logo="https://i.imgur.com/gaket4B.png",City Eden KinoAsia [Not 24/7]
+https://cityeden.catcast.tv/content/34393/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/9rKHwBV.png",City Eden KinoDetektiv [Not 24/7]
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/itRbMX3.png",City Eden KinoDok [Not 24/7]
+https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/29ddffh.png",City Eden KinoDrama [Not 24/7]
+https://cityeden.catcast.tv/content/45269/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/I64FeIO.png",City Eden KinoFantastika [Not 24/7]
+https://cityeden.catcast.tv/content/45268/index.m3u8
+#EXTINF:-1 tvg-id="s0.cityedem-kinoklas" group-title="Россия" tvg-logo="https://i.imgur.com/0qGCS1S.png",City Eden KinoKlassika [Not 24/7]
+https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/Aga2XVA.png",City Eden KinoKomediya [Not 24/7]
+https://cityeden.catcast.tv/content/41331/index.m3u8
+#EXTINF:-1 tvg-id="s0.cityedem-kinomist" group-title="Россия" tvg-logo="https://i.imgur.com/s1Pid0K.png",City Eden KinoMistika [Not 24/7]
+https://cityeden.catcast.tv/content/40783/index.m3u8
 #EXTINF:-1 tvg-id="s0.cityedem-kinosem" group-title="Россия" tvg-logo="https://i.imgur.com/YoWOZMx.png",City Eden KinoSemya [Not 24/7]
 https://v2.catcast.tv/content/38128/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/mT5liTh.png",City Eden TeleNovella [Not 24/7]
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/BM4E0Kr.png",City Eden MedZdrav [Not 24/7]
+https://cityeden.catcast.tv/content/47519/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/ozEqob9.png",City Eden Play [Not 24/7]
+https://cityeden.catcast.tv/content/34100/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/wR0pvRc.png",City Eden Recepty Gurmana [Not 24/7]
+https://cityeden.catcast.tv/content/47516/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/V3MTfyc.png",City Eden Sirtaki TV [Not 24/7]
+https://cityeden.catcast.tv/content/46421/index.m3u8
+#EXTINF:-1 tvg-id="s0.cityedem-telenov" group-title="Россия" tvg-logo="https://i.imgur.com/mT5liTh.png",City Eden TeleNovella [Not 24/7]
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/X9kACKi.png",City Eden TV [Not 24/7]
 https://cityeden.catcast.tv/content/34246/index.m3u8
@@ -542,7 +576,7 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="s0.kinouzhas" group-title="Россия" tvg-logo="https://i.imgur.com/mAcAAQF.png",Kinouzhas (576p)
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="s0.klukva" group-title="Россия" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",Klukva TV (1080p)
+#EXTINF:-1 group-title="Россия" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",Klukva TV (1080p)
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png",KN Music TV (1080p)
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
@@ -832,7 +866,7 @@ http://31.148.48.15/Russkiy_illusion/index.m3u8
 http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 #EXTINF:-1 tvg-id="s0.rybalka-i-oxota" group-title="Россия" tvg-logo="https://www.cableman.ru/sites/default/files/rybalka_i_ohota_int.png",Rybalka i okhota (576p)
 https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-id="s1.6682" group-title="Россия" tvg-logo="https://i.imgur.com/acrU2IE.png",Ryzhiy (576p)
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/acrU2IE.png",Ryzhiy (576p)
 http://31.148.48.15/Rizhiy/index.m3u8
 #EXTINF:-1 tvg-id="s0.rzhd-tv" group-title="Россия" tvg-logo="https://i.imgur.com/lf1r9L6.png",RZD TV (1080p) [Geo-blocked]
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
