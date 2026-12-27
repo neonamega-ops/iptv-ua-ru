@@ -55,7 +55,7 @@ https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.dom" group-title="Україна" tvg-logo="https://i.imgur.com/3cjaXIF.png",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
-#EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/mbPTVh1.png",Dnipro TV (1080p)
+#EXTINF:-1 tvg-id="s0.dniprotv" group-title="Україна" tvg-logo="https://i.imgur.com/mbPTVh1.png",Dnipro TV (1080p)
 http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/8h3kOI1.png",Donbass Online (1080p) [Not 24/7]
 http://176.110.1.30:1935/live/donbasonline/playlist.m3u8
@@ -89,7 +89,7 @@ http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 #EXTINF:-1 tvg-id="s0.nadia" group-title="Україна" tvg-logo="https://i.imgur.com/mUx2P29.png" http-user-agent="curl/8.16.0",Hope Channel Ukraine
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.172/index.m3u8
-#EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/Y392Hh4.png",Inter+ (720p)
+#EXTINF:-1 tvg-id="s0.inter-plus-ua" group-title="Україна" tvg-logo="https://i.imgur.com/Y392Hh4.png",Inter+ (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 group-title="Україна" tvg-logo="https://i.imgur.com/tDTUIRm.png",IRT (720p)
 https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
@@ -214,6 +214,8 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-id="s0.solnce" group-title="Україна" tvg-logo="https://i.imgur.com/MrkQLTp.png" http-user-agent="curl/8.16.0",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
+#EXTINF:-1 tvg-id="s0.sport-1-cz" group-title="Україна" tvg-logo="https://i.imgur.com/Zjb8awW.png",Sport 1 (Ukraine) (576p)
+http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8
 #EXTINF:-1 tvg-id="s0.super-plus" group-title="Україна" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Super%2B_UA_%282024%29.svg/960px-Super%2B_UA_%282024%29.svg.png",Super+ (360p)
 http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1 tvg-id="s0.ua-donbas" group-title="Україна" tvg-logo="https://i.imgur.com/GPXrpJC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Suspilne. Donbas
@@ -416,7 +418,7 @@ https://cityeden.catcast.tv/content/47400/index.m3u8
 https://cityeden.catcast.tv/content/41333/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/67CWCtz.png",City Eden KinoArt [Not 24/7]
 https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 tvg-id="s0.cityedem-kinoazia" group-title="Россия" tvg-logo="https://i.imgur.com/gaket4B.png",City Eden KinoAsia [Not 24/7]
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/gaket4B.png",City Eden KinoAsia [Not 24/7]
 https://cityeden.catcast.tv/content/34393/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/9rKHwBV.png",City Eden KinoDetektiv [Not 24/7]
 https://cityeden.catcast.tv/content/41327/index.m3u8
@@ -432,7 +434,7 @@ https://cityeden.catcast.tv/content/34185/index.m3u8
 https://cityeden.catcast.tv/content/41331/index.m3u8
 #EXTINF:-1 tvg-id="s0.cityedem-kinomist" group-title="Россия" tvg-logo="https://i.imgur.com/s1Pid0K.png",City Eden KinoMistika [Not 24/7]
 https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 tvg-id="s0.cityedem-kinosem" group-title="Россия" tvg-logo="https://i.imgur.com/YoWOZMx.png",City Eden KinoSemya [Not 24/7]
+#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/YoWOZMx.png",City Eden KinoSemya [Not 24/7]
 https://v2.catcast.tv/content/38128/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/BM4E0Kr.png",City Eden MedZdrav [Not 24/7]
 https://cityeden.catcast.tv/content/47519/index.m3u8
@@ -866,7 +868,7 @@ http://31.148.48.15/Sarafan/index.m3u8
 http://31.148.48.15/7TV/index.m3u8
 #EXTINF:-1 tvg-id="s0.sever" group-title="Россия" tvg-logo="https://i.imgur.com/sTOQLYl.png",Sever (1080p)
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-logo="https://i.imgur.com/Fk4sd8t.png",Shanson TV SD (576p)
+#EXTINF:-1 tvg-id="s0.shanson-tv" group-title="Россия" tvg-logo="https://i.imgur.com/Fk4sd8t.png",Shanson TV SD (576p)
 http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 tvg-id="s0.schelkovo" group-title="Россия" tvg-logo="https://i.imgur.com/0us6l04.png",Shchyolkovskoe TV (576p) [Not 24/7]
 http://stream0.tv41.ru/live.m3u8
